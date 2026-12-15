@@ -4,11 +4,24 @@
   --background: #e6ebf2;
   --foreground: #12141a;
   --accent: #c8ff00;
+  --accent-hover: #bce600;
   --accent-ink: #101208;
+  --accent-ink-muted: #2d3412;
   --ink-soft: #5c6475;
   --panel: rgba(255, 255, 255, 0.55);
   --line: rgba(18, 20, 26, 0.12);
   --header-bg: rgba(230, 235, 242, 0.88);
+  --surface-terminal-bg: #12141a;
+  --surface-terminal-fg: #eef2f7;
+  --surface-terminal-muted: #a3acb9;
+  --surface-terminal-accent: #c8ff00;
+  --surface-invert-bg: #12141a;
+  --surface-invert-fg: #e6ebf2;
+  --surface-invert-muted: #a3acb9;
+  --surface-cta-bg: #12141a;
+  --surface-cta-fg: #e6ebf2;
+  --surface-cta-hover-bg: #000000;
+  --surface-cta-hover-fg: #ffffff;
   --atmosphere:
     radial-gradient(ellipse 80% 50% at 10% -10%, rgba(200, 255, 0, 0.28), transparent 55%),
     radial-gradient(ellipse 60% 40% at 90% 10%, rgba(90, 140, 255, 0.18), transparent 50%),
@@ -21,11 +34,24 @@
     --background: #0f1218;
     --foreground: #eef2f7;
     --accent: #c8ff00;
+    --accent-hover: #bce600;
     --accent-ink: #101208;
+    --accent-ink-muted: #2d3412;
     --ink-soft: #8b93a3;
     --panel: rgba(255, 255, 255, 0.06);
     --line: rgba(238, 242, 247, 0.12);
     --header-bg: rgba(15, 18, 24, 0.9);
+    --surface-terminal-bg: #0b0e14;
+    --surface-terminal-fg: #eef2f7;
+    --surface-terminal-muted: #a3acb9;
+    --surface-terminal-accent: #c8ff00;
+    --surface-invert-bg: #eef2f7;
+    --surface-invert-fg: #0f1218;
+    --surface-invert-muted: #4b5563;
+    --surface-cta-bg: #eef2f7;
+    --surface-cta-fg: #0f1218;
+    --surface-cta-hover-bg: #ffffff;
+    --surface-cta-hover-fg: #0f1218;
     --atmosphere:
       radial-gradient(ellipse 70% 45% at 15% 0%, rgba(200, 255, 0, 0.12), transparent 55%),
       radial-gradient(ellipse 50% 40% at 90% 10%, rgba(90, 140, 255, 0.1), transparent 50%),
@@ -70,14 +96,89 @@ body {
   mask-image: radial-gradient(ellipse at 40% 0%, black 10%, transparent 65%);
 }
 
-/* Inverted band: uses tokens so light + dark schemes both stay readable */
+/* Dark terminal surface: remains dark in both light and dark color schemes */
+.lab-terminal {
+  background: var(--surface-terminal-bg);
+  color: var(--surface-terminal-fg);
+}
+
+.lab-terminal-muted {
+  color: var(--surface-terminal-muted);
+}
+
+.lab-terminal-accent {
+  color: var(--surface-terminal-accent);
+}
+
+/* Inverted band: uses opaque semantic tokens so light + dark schemes both stay readable */
 .lab-invert {
-  background: var(--foreground);
-  color: var(--background);
+  background: var(--surface-invert-bg);
+  color: var(--surface-invert-fg);
 }
 
 .lab-invert-muted {
-  color: color-mix(in srgb, var(--background) 55%, transparent);
+  color: var(--surface-invert-muted);
+}
+
+/* Paired accent surface: sets background, primary ink, muted ink, and icon colors together */
+.surface-accent {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.surface-accent:hover,
+.surface-accent:focus-visible {
+  background: var(--accent-hover);
+  color: var(--accent-ink);
+}
+
+.surface-accent .surface-muted {
+  color: var(--accent-ink-muted);
+}
+
+.surface-accent .surface-icon {
+  color: var(--accent-ink);
+}
+
+.surface-accent-hover {
+  background: var(--panel);
+  color: var(--foreground);
+}
+
+.surface-accent-hover .surface-muted {
+  color: var(--ink-soft);
+}
+
+.surface-accent-hover .surface-icon {
+  color: var(--foreground);
+}
+
+.surface-accent-hover:hover,
+.surface-accent-hover:focus-visible {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.surface-accent-hover:hover .surface-muted,
+.surface-accent-hover:focus-visible .surface-muted {
+  color: var(--accent-ink-muted);
+}
+
+.surface-accent-hover:hover .surface-icon,
+.surface-accent-hover:focus-visible .surface-icon {
+  color: var(--accent-ink);
+}
+
+/* Paired primary CTA surface: preserves contrast across default and hover states in both schemes */
+.surface-cta-primary {
+  background: var(--surface-cta-bg);
+  color: var(--surface-cta-fg);
+}
+
+.surface-cta-primary:hover,
+.surface-cta-primary:focus-visible {
+  background: var(--surface-cta-hover-bg);
+  color: var(--surface-cta-hover-fg);
 }
 
 html {

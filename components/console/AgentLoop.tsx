@@ -86,7 +86,7 @@ export default function AgentLoop() {
                       }`}
                     >
                       <span
-                        className={`mb-2 flex h-5 w-5 items-center justify-center font-mono text-[10px] font-bold sm:absolute sm:-top-2.5 sm:left-4 sm:mb-0 sm:bg-[var(--background)] sm:ring-2 ${
+                        className={`mb-2 flex h-5 w-5 items-center justify-center font-mono text-[10px] font-bold sm:absolute sm:-top-2.5 sm:left-4 sm:mb-0 sm:ring-2 ${
                           active
                             ? "bg-[var(--accent)] text-[var(--accent-ink)] sm:ring-[var(--foreground)]"
                             : "bg-[var(--foreground)] text-[var(--background)] sm:ring-[var(--foreground)]"
@@ -99,7 +99,7 @@ export default function AgentLoop() {
                       </span>
                       <span
                         className={`mt-1 block text-[11px] leading-snug sm:text-xs ${
-                          active ? "text-[var(--background)]/65" : "text-[color:var(--ink-soft)]"
+                          active ? "lab-invert-muted" : "text-[color:var(--ink-soft)]"
                         }`}
                       >
                         {s.problem}
@@ -156,17 +156,17 @@ export default function AgentLoop() {
                 </div>
               </div>
 
-              <div className="lab-invert border-t-2 border-[var(--foreground)] p-6 sm:p-9 lg:border-t-0">
+              <div className="lab-terminal border-t-2 border-[var(--foreground)] p-6 sm:p-9 lg:border-t-0">
                 <div className="flex items-center justify-between gap-3">
-                  <p className="lab-invert-muted font-mono text-[11px] tracking-[0.18em] uppercase">
+                  <p className="lab-terminal-muted font-mono text-[11px] tracking-[0.18em] uppercase">
                     Live trace
                   </p>
-                  <span className="flex items-center gap-1.5 font-mono text-[11px] text-[var(--accent)]">
-                    <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[var(--accent)]" />
+                  <span className="lab-terminal-accent flex items-center gap-1.5 font-mono text-[11px]">
+                    <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[var(--surface-terminal-accent)]" />
                     running
                   </span>
                 </div>
-                <pre className="mt-5 space-y-2 font-mono text-[12px] leading-relaxed text-[var(--accent)] sm:text-[13px]">
+                <pre className="lab-terminal-accent mt-5 space-y-2 font-mono text-[12px] leading-relaxed sm:text-[13px]">
                   {stage.trace.map((line) => (
                     <motion.div
                       key={line}
@@ -178,7 +178,7 @@ export default function AgentLoop() {
                     </motion.div>
                   ))}
                   <span
-                    className="inline-block w-[7px] translate-y-[2px] bg-[var(--accent)] align-middle"
+                    className="inline-block w-[7px] translate-y-[2px] bg-[var(--surface-terminal-accent)] align-middle"
                     style={{
                       height: "0.9em",
                       animation: prefersReducedMotion

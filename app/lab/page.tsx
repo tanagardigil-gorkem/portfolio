@@ -26,14 +26,14 @@ export default function LabPage() {
               href={item.href}
               target={item.href.startsWith("http") ? "_blank" : undefined}
               rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
-              className="border-2 border-[var(--foreground)] bg-[var(--panel)] p-6 transition hover:bg-[var(--accent)]"
+              className="surface-accent-hover border-2 border-[var(--foreground)] p-6 transition"
             >
               <h2 className="font-[family-name:var(--font-display)] text-xl font-extrabold">
                 {item.name}
               </h2>
               <p className="mt-3 text-sm font-semibold">{item.problem}</p>
-              <p className="mt-2 text-sm text-[color:var(--ink-soft)]">{item.summary}</p>
-              <p className="mt-4 font-mono text-[11px] text-[color:var(--ink-soft)]">
+              <p className="surface-muted mt-2 text-sm">{item.summary}</p>
+              <p className="surface-muted mt-4 font-mono text-[11px]">
                 {item.tech.join(" · ")}
               </p>
             </a>
