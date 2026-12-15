@@ -261,8 +261,8 @@ function SurfacePreview({
     <div
       className={`flex min-h-[4.75rem] flex-1 items-center justify-center px-3 ${
         dark
-          ? "bg-[var(--foreground)] text-white"
-          : "bg-[#e6ebf2] text-[var(--foreground)]"
+          ? "bg-[#12141a] text-[#eef2f7]"
+          : "bg-[#e6ebf2] text-[#12141a]"
       }`}
     >
       {children}
@@ -293,7 +293,7 @@ export default function BrandMarksPage() {
           {alternatives.map((alt) => (
             <article
               key={alt.id}
-              className="flex flex-col border-2 border-[var(--foreground)] bg-white/60 p-5"
+              className="flex flex-col border-2 border-[var(--foreground)] bg-[var(--panel)] p-5"
             >
               <p className="font-mono text-[11px] tracking-wider text-[color:var(--ink-soft)] uppercase">
                 Option {alt.id}
@@ -322,11 +322,11 @@ export default function BrandMarksPage() {
           <h2 className="font-[family-name:var(--font-display)] text-2xl font-extrabold">
             Nav strip — light
           </h2>
-          <div className="mt-4 flex flex-wrap items-end gap-7 border-2 border-[var(--foreground)] bg-white/80 px-5 py-5 text-[var(--foreground)]">
+          <div className="mt-4 flex flex-wrap items-end gap-7 border-2 border-[var(--foreground)] bg-[#f4f6fa] px-5 py-5 text-[#12141a]">
             {alternatives.map((alt) => (
               <div key={alt.id} className="flex flex-col items-center gap-2">
                 {alt.render(alt.box)}
-                <span className="font-mono text-[10px] text-[color:var(--ink-soft)]">{alt.id}</span>
+                <span className="font-mono text-[10px] text-[#5c6475]">{alt.id}</span>
               </div>
             ))}
           </div>
@@ -336,11 +336,11 @@ export default function BrandMarksPage() {
           <h2 className="font-[family-name:var(--font-display)] text-2xl font-extrabold">
             Nav strip — dark
           </h2>
-          <div className="mt-4 flex flex-wrap items-end gap-7 border-2 border-[var(--foreground)] bg-[var(--foreground)] px-5 py-5 text-white">
+          <div className="mt-4 flex flex-wrap items-end gap-7 border-2 border-[var(--foreground)] bg-[#12141a] px-5 py-5 text-[#eef2f7]">
             {alternatives.map((alt) => (
               <div key={alt.id} className="flex flex-col items-center gap-2">
                 {alt.render(alt.box)}
-                <span className="font-mono text-[10px] text-white/45">{alt.id}</span>
+                <span className="font-mono text-[10px] text-[#a3acb9]">{alt.id}</span>
               </div>
             ))}
           </div>

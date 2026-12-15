@@ -93,10 +93,10 @@ export default function PostBody({ content }: { content: string }) {
           return (
             <pre
               key={i}
-              className="lab-invert mt-4 overflow-x-auto border-2 border-[var(--foreground)] p-4 font-mono text-[13px] leading-relaxed text-[var(--accent)]"
+              className="lab-terminal lab-terminal-accent mt-4 overflow-x-auto border-2 border-[var(--foreground)] p-4 font-mono text-[13px] leading-relaxed"
             >
               {lang ? (
-                <span className="mb-2 block font-mono text-[10px] tracking-wider text-[var(--accent)]/60 uppercase">
+                <span className="lab-terminal-muted mb-2 block font-mono text-[10px] tracking-wider uppercase">
                   {lang}
                 </span>
               ) : null}

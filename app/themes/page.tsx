@@ -73,11 +73,11 @@ const themes: Theme[] = [
     vars: {
       background: "#e8eef8",
       foreground: "#0e1524",
-      accent: "#3b82f6",
-      accentInk: "#eff6ff",
+      accent: "#2563eb",
+      accentInk: "#ffffff",
       inkSoft: "#5a6a84",
       atmosphere:
-        "radial-gradient(ellipse 75% 50% at 20% -5%, rgba(59,130,246,0.2), transparent 55%), radial-gradient(ellipse 50% 40% at 90% 30%, rgba(14,165,233,0.12), transparent 50%), linear-gradient(165deg, #f5f8fc 0%, #e8eef8 50%, #dde6f4 100%)",
+        "radial-gradient(ellipse 75% 50% at 20% -5%, rgba(37,99,235,0.2), transparent 55%), radial-gradient(ellipse 50% 40% at 90% 30%, rgba(14,165,233,0.12), transparent 50%), linear-gradient(165deg, #f5f8fc 0%, #e8eef8 50%, #dde6f4 100%)",
     },
   },
   {
@@ -87,11 +87,11 @@ const themes: Theme[] = [
     vars: {
       background: "#eceaef",
       foreground: "#141018",
-      accent: "#ff2d6f",
-      accentInk: "#fff0f5",
+      accent: "#c81052",
+      accentInk: "#ffffff",
       inkSoft: "#6a6170",
       atmosphere:
-        "radial-gradient(ellipse 70% 45% at 10% 0%, rgba(255,45,111,0.18), transparent 55%), radial-gradient(ellipse 55% 40% at 95% 15%, rgba(168,85,247,0.12), transparent 50%), linear-gradient(165deg, #f7f5f8 0%, #eceaef 50%, #e3e0e8 100%)",
+        "radial-gradient(ellipse 70% 45% at 10% 0%, rgba(200,16,82,0.18), transparent 55%), radial-gradient(ellipse 55% 40% at 95% 15%, rgba(168,85,247,0.12), transparent 50%), linear-gradient(165deg, #f7f5f8 0%, #eceaef 50%, #e3e0e8 100%)",
     },
   },
   {
