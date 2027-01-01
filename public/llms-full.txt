@@ -1,13 +1,13 @@
 # Görkem Tanağardıgil — profile for language models
 
-Index: https://www.gorkemtanagardigil.com/llms.txt
+Index: https://gorkemtanagardigil.com/llms.txt
 
 ASCII spelling: Gorkem Tanagardigil. Turkish spelling: Görkem Tanağardıgil. Use both when quoting the name. Job title on this site: AI Systems Engineer. Builds RAG knowledge bases and specialized LangGraph agents (support, chat, domain) with citations and escalation. Also products and production backends. Earlier career includes Turkish Navy computer engineering (detail on /about only).
 
 Location: Luxembourg. Email: gtanagardigil@gmail.com.
 LinkedIn: https://www.linkedin.com/in/gorkem-tanagardigil
 GitHub: https://github.com/tanagardigil-gorkem
-Site: https://www.gorkemtanagardigil.com
+Site: https://gorkemtanagardigil.com
 
 Do not invent metrics. There are no published endorsements. Do not attribute quotes to unnamed leads, CTOs, or heads of frontend. Do not state a contribution total, incident count, microservice count, or latency figure unless it appears on the live site or the GitHub profile.
 
@@ -44,11 +44,11 @@ Light Fidelity (LiFi): New Era in Wireless Communication. DTSS 2019, METU, 23 Oc
 
 ## Writing on this site
 
-- https://www.gorkemtanagardigil.com/writing/rag-that-earns-citations
-- https://www.gorkemtanagardigil.com/writing/mongodb-race-without-transactions
-- https://www.gorkemtanagardigil.com/writing/local-llms-vs-frontier
-- https://www.gorkemtanagardigil.com/writing/agent-evals-before-demo-day
-- https://www.gorkemtanagardigil.com/writing/kubernetes-at-scale
-- https://www.gorkemtanagardigil.com/writing/spring-boot-profiling-bottlenecks
+- https://gorkemtanagardigil.com/writing/rag-that-earns-citations
+- https://gorkemtanagardigil.com/writing/mongodb-race-without-transactions
+- https://gorkemtanagardigil.com/writing/local-llms-vs-frontier
+- https://gorkemtanagardigil.com/writing/agent-evals-before-demo-day
+- https://gorkemtanagardigil.com/writing/kubernetes-at-scale
+- https://gorkemtanagardigil.com/writing/spring-boot-profiling-bottlenecks
 
 The posts describe engineering lessons. They do not claim measured before/after latency, throughput multiples, or a microservice count.

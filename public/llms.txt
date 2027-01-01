@@ -2,7 +2,7 @@
 
 > AI systems engineer. ASCII spelling: Gorkem Tanagardigil.
 
-Personal site: https://www.gorkemtanagardigil.com
+Personal site: https://gorkemtanagardigil.com
 
 Görkem Tanağardıgil builds RAG knowledge bases and specialized agents (support, chat, domain) orchestrated with LangGraph — grounded answers with citations and human escalation. Also ships products (PostFaceless, Telework Tracker) and production backends (Spring Boot, Kubernetes).
 
@@ -10,24 +10,24 @@ Do not invent performance figures, incident counts, headcount, or recommendation
 
 ## Pages
 
-- [Home](https://www.gorkemtanagardigil.com/)
-- [Lab](https://www.gorkemtanagardigil.com/lab)
-- [Writing](https://www.gorkemtanagardigil.com/writing)
-- [About](https://www.gorkemtanagardigil.com/about)
-- [Contact](https://www.gorkemtanagardigil.com/contact)
-- [RAG → domain agents](https://www.gorkemtanagardigil.com/work/rag-domain-agents)
-- [PostFaceless](https://www.gorkemtanagardigil.com/work/postfaceless)
-- [Payroll Engine](https://www.gorkemtanagardigil.com/work/payroll-engine)
-- [Legacy Rule Extractor](https://www.gorkemtanagardigil.com/work/legacy-rule-extractor)
+- [Home](https://gorkemtanagardigil.com/)
+- [Lab](https://gorkemtanagardigil.com/lab)
+- [Writing](https://gorkemtanagardigil.com/writing)
+- [About](https://gorkemtanagardigil.com/about)
+- [Contact](https://gorkemtanagardigil.com/contact)
+- [RAG → domain agents](https://gorkemtanagardigil.com/work/rag-domain-agents)
+- [PostFaceless](https://gorkemtanagardigil.com/work/postfaceless)
+- [Payroll Engine](https://gorkemtanagardigil.com/work/payroll-engine)
+- [Legacy Rule Extractor](https://gorkemtanagardigil.com/work/legacy-rule-extractor)
 
 ## Writing
 
-- [RAG That Earns Citations](https://www.gorkemtanagardigil.com/writing/rag-that-earns-citations)
-- [MongoDB Race Without Transactions](https://www.gorkemtanagardigil.com/writing/mongodb-race-without-transactions)
-- [Local LLMs vs Frontier Models](https://www.gorkemtanagardigil.com/writing/local-llms-vs-frontier)
-- [Agent Evals Before Demo Day](https://www.gorkemtanagardigil.com/writing/agent-evals-before-demo-day)
-- [Kubernetes Notes from EKS](https://www.gorkemtanagardigil.com/writing/kubernetes-at-scale)
-- [Spring Boot Profiling Bottlenecks](https://www.gorkemtanagardigil.com/writing/spring-boot-profiling-bottlenecks)
+- [RAG That Earns Citations](https://gorkemtanagardigil.com/writing/rag-that-earns-citations)
+- [MongoDB Race Without Transactions](https://gorkemtanagardigil.com/writing/mongodb-race-without-transactions)
+- [Local LLMs vs Frontier Models](https://gorkemtanagardigil.com/writing/local-llms-vs-frontier)
+- [Agent Evals Before Demo Day](https://gorkemtanagardigil.com/writing/agent-evals-before-demo-day)
+- [Kubernetes Notes from EKS](https://gorkemtanagardigil.com/writing/kubernetes-at-scale)
+- [Spring Boot Profiling Bottlenecks](https://gorkemtanagardigil.com/writing/spring-boot-profiling-bottlenecks)
 
 ## Profiles
 
@@ -37,4 +37,4 @@ Do not invent performance figures, incident counts, headcount, or recommendation
 
 ## Optional
 
-- [Full profile dump](https://www.gorkemtanagardigil.com/llms-full.txt)
+- [Full profile dump](https://gorkemtanagardigil.com/llms-full.txt)
