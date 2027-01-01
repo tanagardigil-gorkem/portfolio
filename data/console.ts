@@ -170,7 +170,7 @@ export const launchMissions: {
   {
     id: "gsc-verify",
     title: "Verify domain in Google Search Console",
-    detail: "Add https://www.gorkemtanagardigil.com and complete DNS or HTML ownership verification.",
+    detail: "Add https://gorkemtanagardigil.com and complete DNS or HTML ownership verification.",
     status: "todo",
     owner: "you",
   },

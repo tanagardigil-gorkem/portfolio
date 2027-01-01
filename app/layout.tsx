@@ -54,13 +54,14 @@ export const metadata: Metadata = {
     jobTitle,
   ],
   alternates: {
-    canonical: "/",
+    // "./" resolves to each page's own path; "/" would point every page at home.
+    canonical: "./",
   },
   openGraph: {
     title: "Görkem Tanağardıgil — AI Systems Engineer",
     description:
       "Agentic pipelines, RAG, and production systems. Plan → tool → observe → adapt.",
-    url: siteUrl,
+    url: "./",
     siteName: personName,
     type: "website",
     locale: "en_US",

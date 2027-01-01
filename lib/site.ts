@@ -1,4 +1,4 @@
-export const siteUrl = "https://www.gorkemtanagardigil.com";
+export const siteUrl = "https://gorkemtanagardigil.com";
 
 export const personName = "Görkem Tanağardıgil";
 export const personNameAscii = "Gorkem Tanagardigil";

@@ -1,6 +1,6 @@
 # Portfolio
 
-Next.js portfolio for [gorkemtanagardigil.com](https://gorkemtanagardigil.com), deployed with Coolify on a VPS.
+Next.js portfolio for [gorkemtanagardigil.com](https://gorkemtanagardigil.com), deployed as a static export on Cloudflare Workers.
 
 ## Local development
 
@@ -12,27 +12,20 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000).
 
 ```bash
-npm run build
-npm start
+npm run preview
 ```
 
-## Coolify (production)
+## Cloudflare Workers (production)
 
-This repo is set up for a **Dockerfile** build with Next.js `standalone` output.
+`npm run build` writes a static export to `out/`, which Cloudflare serves as Workers static assets. There is no server code.
 
-| Setting | Value |
+| File | Purpose |
 |--------|--------|
-| Build pack | Dockerfile |
-| Branch | `master` |
-| Port | `3000` |
-| Domain | `gorkemtanagardigil.com` |
-| Auto-deploy | On push to `master` |
-
-**DNS:** Point `gorkemtanagardigil.com` (and `www` if you use it) at the VPS IP, then enable HTTPS in Coolify.
-
-**Local image check (optional):**
+| `wrangler.jsonc` | Worker name and asset settings |
+| `public/_redirects` | Legacy `/log/*` redirects |
+| `public/_headers` | Image content types and long-term caching |
 
 ```bash
-docker build -t portfolio .
-docker run --rm -p 3000:3000 portfolio
+npm run preview   # build and serve locally with the Workers runtime
+npm run deploy    # build and deploy
 ```
