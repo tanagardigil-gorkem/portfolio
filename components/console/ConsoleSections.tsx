@@ -85,7 +85,7 @@ export function FeaturedWork() {
                     {item.tech.join(" · ")}
                   </p>
                 </div>
-                <span className="inline-flex h-10 w-10 items-center justify-center border-2 border-[var(--foreground)] transition group-hover:bg-[var(--accent)]">
+                <span className="inline-flex h-10 w-10 items-center justify-center border-2 border-[var(--foreground)] transition group-hover:bg-[var(--accent)] group-hover:text-[var(--accent-ink)]">
                   <ArrowUpRight size={18} />
                 </span>
               </Link>
@@ -127,18 +127,18 @@ export function LabPreview() {
               href={item.href}
               target={item.href.startsWith("http") ? "_blank" : undefined}
               rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
-              className="group border-2 border-[var(--foreground)] bg-[var(--panel)] p-6 transition hover:bg-[var(--accent)]"
+              className="group surface-accent-hover border-2 border-[var(--foreground)] p-6 transition"
             >
               <div className="flex items-start justify-between gap-3">
                 <h3 className="font-[family-name:var(--font-display)] text-lg font-extrabold">
                   {item.name}
                 </h3>
-                <ArrowUpRight size={18} className="opacity-50 group-hover:opacity-100" />
+                <ArrowUpRight size={18} className="surface-icon opacity-70 transition group-hover:opacity-100" />
               </div>
-              <p className="mt-3 text-sm font-semibold text-[var(--foreground)] group-hover:text-[var(--accent-ink)]">
+              <p className="mt-3 text-sm font-semibold">
                 {item.problem}
               </p>
-              <p className="mt-2 text-sm text-[color:var(--ink-soft)] group-hover:text-[var(--accent-ink)]">
+              <p className="surface-muted mt-2 text-sm">
                 {item.summary}
               </p>
             </a>

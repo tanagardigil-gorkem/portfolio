@@ -41,7 +41,7 @@ export default function ConsoleHero() {
             <div className="flex shrink-0 flex-wrap gap-3">
               <Link
                 href="#agent-loop"
-                className="inline-flex items-center justify-center bg-[var(--foreground)] px-5 py-3 text-sm font-semibold text-[var(--background)] transition hover:bg-black"
+                className="surface-cta-primary inline-flex items-center justify-center px-5 py-3 text-sm font-semibold transition"
               >
                 {heroCopy.ctaPrimary}
               </Link>
